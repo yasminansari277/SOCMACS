@@ -1,0 +1,24 @@
+cd nextscholar
+
+git init
+
+git add .
+
+git commit -m "Initial commit - NextScholar project"
+
+
+copy link from github repo
+
+like :   https://github.com/your-username/nextscholar.git
+
+
+git branch -M main
+
+git remote add origin https://github.com/your-username/nextscholar.git
+
+git push -u origin main
+
+
+git add README.md
+git commit -m "Add professional README"
+git push
